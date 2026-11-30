@@ -1,0 +1,25 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {STAGES,fact,gap,clientByName,reminders,meetingBrief,clientProjection,operationalSummary,knowledgeAnswer,alfred} from './core.mjs';
+
+const synthetic={id:'12345678-0000-4000-8000-000000000001',kind:'client',name:'TEST / SYNTHETIC Grace Lim',stage:'REVIEW',goals:'Private goal',clientSafeGoals:'Approved goal',privateNotes:'PRIVATE STRATEGY',contact:'555-0000',followUp:'2026-10-08',family:'Synthetic spouse',annualIncome:fact('known',0)};
+test('pipeline covers all seven required stages',()=>assert.deepEqual(STAGES,['NEW_LEAD','CONTACTED','FACT_FIND','PROPOSAL','FOLLOW_UP','CLOSED','REVIEW']));
+test('zero differs from undisclosed and not collected',()=>{assert.deepEqual(fact('known',0),{state:'known',value:0});assert.deepEqual(fact('declined',999),{state:'declined',value:null});assert.deepEqual(fact('not_collected',0),{state:'not_collected',value:null})});
+test('indicative gap requires disclosed inputs and adviser review',()=>{assert.equal(gap(fact('known',0),fact('known',0),9).shortfall,0);assert.equal(gap(fact('known',100000),fact(),9).status,'INCOMPLETE');assert.equal(gap(fact('known',100000),fact('known',100000),9).shortfall,800000)});
+test('client retrieval resolves one match and asks for ambiguous names',()=>{assert.equal(clientByName([synthetic],'Grace').record.id,synthetic.id);assert.equal(clientByName([synthetic,{...synthetic,id:'other'}],'Grace').reason,'AMBIGUOUS');assert.equal(clientByName([],'Grace').reason,'NOT_FOUND')});
+test('G.T.R. finds a synthetic-prefixed client and answers both parts of a saved-facts question',()=>{const saved={...synthetic,name:'TEST / SYNTHETIC Grace Lim',lastInteraction:'Synthetic goals review'};const reply=alfred('What did I discuss with Grace Lim last time, and when is the follow-up?',[saved]);assert.equal(reply.clientId,saved.id);assert.match(reply.text,/Synthetic goals review/);assert.match(reply.text,/Follow-up:/)});
+test('meeting brief uses saved facts and labels missing facts',()=>{const brief=meetingBrief(synthetic,[]);assert.equal(brief.family,'Synthetic spouse');assert.equal(brief.existingCover,'Not recorded');assert.equal(brief.adviserReviewRequired,true)});
+test('reminders use due dates from private records',()=>assert.equal(reminders([synthetic],'2026-10-08')[0].label,'Follow up'));
+test('recurring appointment reminders follow live exceptions and skip cancelled dates',()=>{
+ const meeting={id:'735cf028-90e2-4492-9ad0-9a2aa2432013',kind:'meeting',clientId:synthetic.id,title:'TEST / SYNTHETIC Review',startsAt:'2026-10-12T09:00',status:'Planned',reminderMinutesBefore:1440,recurrence:{frequency:'weekly',interval:1,count:3,weekdays:[0],exceptions:{'2026-10-19':{startsAt:'2026-10-20T10:00'},'2026-10-26':{status:'Cancelled'}}}};
+ assert.equal(reminders([meeting],'2026-10-11').length,1);
+ assert.equal(reminders([meeting],'2026-10-19').length,1);
+ assert.equal(reminders([meeting],'2026-10-25').length,0);
+});
+test('client projection excludes private adviser data and unapproved goals',()=>{const projection=clientProjection(synthetic),serialized=JSON.stringify(projection);assert.equal(projection.goals,'Approved goal');assert.ok(!serialized.includes('PRIVATE STRATEGY'));assert.ok(!serialized.includes('555-0000'));assert.ok(!serialized.includes('Private goal'))});
+test('operational summary contains no name or financial fact',()=>{const summary=JSON.stringify(operationalSummary(synthetic));assert.ok(!summary.includes('Grace'));assert.ok(!summary.includes('PRIVATE'));assert.equal(JSON.parse(summary).containsSensitiveDetails,false)});
+test('unsupported policy question refuses to guess',()=>assert.match(knowledgeAnswer('entry age for plan',[]).answer,/No approved saved document fact/));
+test('approved fact answer carries exact source provenance',()=>{const answer=knowledgeAnswer('entry age', [{kind:'knowledge',approved:true,topic:'entry age',fact:'Synthetic entry age 21–60',document:'TEST PIP',version:'2026-10',page:'4',section:'Eligibility'}]);assert.equal(answer.sources[0].page,'4');assert.equal(answer.answer,'Synthetic entry age 21–60')});
+test('G.T.R. retrieves client context and never sends a draft',()=>{const reply=alfred('draft a follow-up for Grace',[synthetic]);assert.equal(reply.draftOnly,true);assert.match(reply.text,/No message was sent/);assert.equal(alfred('when should I follow up with her?',[synthetic],synthetic.id).clientId,synthetic.id)});
+test('G.T.R. prepares a named pre-meeting brief from the saved client',()=>{const answer=alfred('Prepare a meeting brief for Grace',[synthetic]);assert.equal(answer.clientId,synthetic.id);assert.equal(answer.brief.name,synthetic.name)});
+test('forms require a verified saved HTTPS link',()=>{assert.match(alfred('give me the nomination form',[]).text,/will not invent a link/);const result=alfred('give me the nomination form',[{kind:'form',title:'Nomination form',url:'https://example.test/form',source:'TEST official library'}]);assert.equal(result.sources[0].section,'https://example.test/form')});

@@ -1,0 +1,7 @@
+{
+  "name": "alfred-v2-acceptance",
+  "private": true,
+  "description": "Repeatable 27-step synthetic browser acceptance for G.T.R. V2 (local, offline config, fresh vault).",
+  "scripts": { "test": "playwright test" },
+  "devDependencies": { "@playwright/test": "1.63.0" }
+}

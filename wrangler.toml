@@ -1,0 +1,11 @@
+# Cloudflare Pages settings for G.T.R. Publish with:  node build.mjs && npx wrangler pages deploy
+name = "gtr-gefa"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-10-01"
+
+# Shared read-only data: GE forms, product library, commission rates, fund prices and news.
+# This app has no FEED_TOKEN, so it can only read this store, never write to it.
+# If you run your own copy on your own Cloudflare account, remove this block (or point it at your own KV store).
+[[kv_namespaces]]
+binding = "FEEDS"
+id = "365ec6d581fb48f5acaedc1f1d142098"

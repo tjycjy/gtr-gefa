@@ -1,0 +1,9 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {retirementProjection,validateRetirementPlan} from './retirement-plan.mjs';
+import {reportModel,clientReportHTML} from './client-report.mjs';
+const inputs={currentAge:40,retirementAge:65,planningAge:85,desiredMonthlyIncome:5000,cpfLifeMonthlyPayout:2000,currentRetirementAssets:100000,annualAdditions:10000,annualGrowthPercent:0,brs:'',frs:'',ers:'',medisaveBenchmark:'',benchmarkYear:''};
+test('retirement planning uses explicit inputs and a straight-line illustration',()=>{const result=retirementProjection(inputs);assert.equal(result.projectedAssets,350000);assert.equal(result.monthlyGap,3000);assert.equal(result.illustrativeTarget,720000);assert.equal(result.illustrativeShortfall,370000);assert.equal(result.path.length,26)});
+test('future CPF benchmark values require a year and are never silently supplied',()=>{assert.throws(()=>validateRetirementPlan({...inputs,frs:500000}),/year/);assert.equal(validateRetirementPlan({...inputs,frs:500000,benchmarkYear:'2026'}).frs,500000)});
+test('saved null benchmarks reopen without inventing zero values',()=>{const saved=validateRetirementPlan(inputs);const reopened=retirementProjection(saved);assert.equal(reopened.frs,null);assert.equal(reopened.illustrativeShortfall,370000)});
+test('invalid ages and speculative growth are rejected',()=>{assert.throws(()=>validateRetirementPlan({...inputs,retirementAge:39}));assert.throws(()=>validateRetirementPlan({...inputs,annualGrowthPercent:25}));assert.throws(()=>validateRetirementPlan({...inputs,planningAge:65}))});
+test('adviser report labels saved retirement projections as illustrations',()=>{const person={id:'TEST',kind:'client',name:'TEST / SYNTHETIC',retirementPlan:inputs};const html=clientReportHTML(reportModel(person,[],{}));assert.match(html,/Retirement illustration and CPF/);assert.match(html,/S\$370,000/);assert.match(html,/excludes inflation/)});
