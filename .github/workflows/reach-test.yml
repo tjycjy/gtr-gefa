@@ -1,0 +1,16 @@
+# One-off check: can GitHub's servers reach the public data sources G.T.R. needs? (Run by hand; reads only.)
+name: Reach test
+on: workflow_dispatch
+jobs:
+  reach:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Try each source
+        run: |
+          ua='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+          try(){ code=$(curl -s -o body -w '%{http_code}' -A "$ua" -H 'Accept: application/json, text/xml, */*' --max-time 30 "$2"); echo "$1: HTTP $code, $(wc -c < body) bytes, starts: $(head -c 80 body | tr -d '\n')"; }
+          try "Great Eastern fund prices" 'https://www.greateasternlife.com/bin/corp-site/fund-prices.json?name=gDaily&mode=daily'
+          try "Yahoo Finance S&P 500" 'https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1d&range=6mo'
+          try "CNA Singapore news" 'https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=10416'
+          try "CNBC world news" 'https://www.cnbc.com/id/100727362/device/rss/rss.html'
+          try "Mothership news" 'https://mothership.sg/feed/'

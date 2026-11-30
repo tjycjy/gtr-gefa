@@ -8,14 +8,14 @@ function verifiedSecret(response,credentialId){
  const authenticatorData=new Uint8Array(response.response?.authenticatorData||[]);
  if(authenticatorData.length<33||!(authenticatorData[32]&4))throw Error('Device verification was not confirmed.');
  const secret=response.getClientExtensionResults()?.prf?.results?.first;
- if(!secret||new Uint8Array(secret).byteLength!==32)throw Error('This authenticator does not support secure vault unlock. Your passphrase still works.');
+ if(!secret||new Uint8Array(secret).byteLength!==32)throw Error('This authenticator does not support secure vault unlock. Your password still works.');
  return secret;
 }
 
 export function deviceUnlockAvailable(){return typeof window!=='undefined'&&window.isSecureContext&&!!navigator.credentials?.create&&!!navigator.credentials?.get&&!!crypto?.subtle}
 export async function hasDeviceUnlock(vault){return !!(await vault.read('meta','device-unlock-v1'))}
 export async function enrollDeviceUnlock(vault){
- if(!vault?.unlocked)throw Error('Unlock with your recovery passphrase first.');
+ if(!vault?.unlocked)throw Error('Unlock with your recovery password first.');
  if(!deviceUnlockAvailable())throw Error('Device unlock needs a secure browser and a supported authenticator.');
  if(await hasDeviceUnlock(vault))throw Error('Device unlock is already set up in this browser.');
  const credential=await navigator.credentials.create({publicKey:{challenge:random(32),rp:{name:'G.T.R.',id:location.hostname},user:{id:random(16),name:'private-vault-owner',displayName:'Private vault owner'},pubKeyCredParams:[{type:'public-key',alg:-7}],authenticatorSelection:{residentKey:'preferred',userVerification:'required'},timeout:60000,attestation:'none',extensions:{prf:{}}}});
@@ -28,11 +28,11 @@ export async function enrollDeviceUnlock(vault){
  return true;
 }
 export async function unlockWithDevice(vault){
- if(!deviceUnlockAvailable())throw Error('Device unlock is unavailable here. Use your recovery passphrase.');
+ if(!deviceUnlockAvailable())throw Error('Device unlock is unavailable here. Use your recovery password.');
  const saved=await vault.read('meta','device-unlock-v1');
  if(!saved||saved.origin!==location.origin)throw Error('Device unlock is not set up in this browser.');
  const response=await navigator.credentials.get({publicKey:{challenge:random(32),allowCredentials:[{type:'public-key',id:unb64(saved.credentialId.replaceAll('-','+').replaceAll('_','/'))}],userVerification:'required',timeout:60000,extensions:{prf:{evalByCredential:{[saved.credentialId]:{first:unb64(saved.prfInput)}}}}}});
  const secret=verifiedSecret(response,saved.credentialId);
  try{const key=await crypto.subtle.importKey('raw',secret,'AES-GCM',false,['decrypt']),plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:unb64(saved.iv),additionalData:encoder.encode(location.origin)},key,unb64(saved.wrapped));await vault.unlock(new TextDecoder().decode(plain))}
- catch{throw Error('Device unlock failed. Use your recovery passphrase.')}
+ catch{throw Error('Device unlock failed. Use your recovery password.')}
 }

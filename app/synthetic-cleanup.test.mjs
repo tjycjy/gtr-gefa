@@ -35,7 +35,7 @@ test('removed records stay gone after vault reload and offline use',async()=>{
  assert.equal((await reopened.records()).length,1);
  assert.equal((await reopened.pending()).length,1);
  assert.equal(reopened.unlocked,true);
- await assert.rejects(()=>reopened.unlock('WRONG-SYNTHETIC-PHRASE'),/Passphrase did not unlock/);
+ await assert.rejects(()=>reopened.unlock('WRONG-SYNTHETIC-PHRASE'),/Password did not unlock/);
 });
 
 test('sync ignores stale queued IDs, preserves unrelated sync, and does not restore retired remote IDs',async()=>{

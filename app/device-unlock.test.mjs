@@ -29,7 +29,7 @@ test('unsupported PRF never saves a device unlock wrapper',async()=>withBrowser(
  assert.equal(meta.size,0);
 }));
 
-test('returning device unlock works after locking without another passphrase entry',async()=>withBrowser(true,async()=>{
+test('returning device unlock works after locking without another password entry',async()=>withBrowser(true,async()=>{
  const meta=new Map(),phrase='SyntheticOnly!2026';let unlocks=0;
  const vault={passphrase:phrase,unlocked:true,read:async(_,id)=>meta.get(id),put:async(_,row)=>meta.set(row.id,row)};
  await enrollDeviceUnlock(vault);vault.passphrase=null;vault.unlocked=false;

@@ -1260,9 +1260,15 @@ body.wb-fullscreen .bottom-nav,body.wb-fullscreen .alfred-fab{display:none!impor
 .doc-viewer-bar strong{margin-right:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .doc-viewer iframe{flex:1;width:100%;border:0}
 .onboard-form{display:grid;gap:10px;margin-top:12px;text-align:left}
+/* The sign-up form is taller than most screens: let the lock screen scroll; auto margins still centre short cards. */
+.lock-screen{overflow-y:auto!important;place-items:start center!important;-webkit-overflow-scrolling:touch}
+.lock-screen .lock-card{margin-top:auto!important;margin-bottom:auto!important}
+.onboard-error{margin:0;color:#fff;background:#B42318;border-radius:10px;font-weight:700;font-size:14px}
+.onboard-error:not(:empty){padding:10px 12px}
 .onboard-form label{display:grid;gap:4px;font-size:14px;font-weight:600;color:#fff!important}
 .onboard-form .fine{color:rgb(255 255 255 / .85)!important}
-.onboard-form .quiet{color:#fff!important;text-decoration:underline;background:transparent!important}
+.onboard-form .quiet,.lock-card .onboard-back{color:#fff!important;text-decoration:underline;background:transparent!important}
+.lock-card .onboard-back{display:block;margin:14px auto 0}.lock-card .onboard-back[hidden]{display:none}
 .onboard-form input{width:100%}
 .onboard-form .fine{margin:2px 0}
 .unlock-progress{margin:14px 0 4px}

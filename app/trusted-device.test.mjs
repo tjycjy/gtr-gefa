@@ -31,7 +31,7 @@ test('phones and tablets (including iPad reporting as a Mac) are never trustable
  });
 });
 
-test('a trusted computer reopens the vault without the passphrase, and the key cannot be read out',()=>browser(DESKTOP,0,async()=>{
+test('a trusted computer reopens the vault without the password, and the key cannot be read out',()=>browser(DESKTOP,0,async()=>{
  const phrase='SyntheticOnly!2026',v=vault(phrase);
  await trustThisComputer(v);
  const row=v.meta.get('trusted-device-v1');

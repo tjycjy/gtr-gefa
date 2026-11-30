@@ -4,7 +4,7 @@ import {expect} from '@playwright/test';
 import {mkdirSync,writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 
-export const PASSPHRASE='synthetic acceptance passphrase 2026';
+export const PASSPHRASE='synthetic acceptance password 2026';
 export const ARTIFACTS=join(import.meta.dirname,'artifacts');
 mkdirSync(ARTIFACTS,{recursive:true});
 
@@ -12,7 +12,7 @@ export const money=n=>`S$${Number(n).toLocaleString('en-SG',{maximumFractionDigi
 export const parseMoney=text=>{const m=String(text).match(/-?S\$-?[\d,]+(?:\.\d+)?/);return m?Number(m[0].replace(/[S$,]/g,'')):null};
 
 export async function unlock(page){
- // A fresh test vault opens on the sign-up page (30 Nov 2026); these journeys use the passphrase path instead.
+ // A fresh test vault opens on the sign-up page (30 Nov 2026); these journeys use the password path instead.
  await page.locator('#onboardForm:visible, #recoveryEntry:visible').first().waitFor();
  if(await page.locator('#onboardForm').isVisible())await page.click('#onboardExisting');
  await page.click('#recoveryEntry');

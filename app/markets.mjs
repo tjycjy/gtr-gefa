@@ -201,7 +201,7 @@ export async function mountFundsHub(outer,{getToken,records=[],onSave=null}){
   const rows=symbols().filter(r=>q?(r.name+' '+r.s).toLowerCase().includes(q):r.group===state.group);
   return `<section class="card"><div class="greatlink-toolbar"><label>Search<input id="mkSearch" type="search" placeholder="S&P 500, Nvidia, oil…" value="${esc(state.search)}"></label><div class="greatlink-filters">${groups.map(g=>`<button type="button" data-mk-group="${esc(g)}" class="${g===state.group&&!q?'active':''}">${esc(g)}</button>`).join('')}</div></div>
    <div class="table-wrap"><table class="data-table mk-table"><thead><tr><th>Name</th><th>Last</th><th>1D</th><th>1M</th><th>YTD</th><th>1Y</th><th>3 months</th></tr></thead><tbody>${rows.map(r=>`<tr><td><button type="button" class="link-button" data-symbol="${esc(r.s)}">${esc(r.name)}</button><small>${esc(r.s)}</small></td><td>${price(r.last)}</td><td class="${tone(r.d1)}">${pct(r.d1)}</td><td class="${tone(r.m1)}">${pct(r.m1)}</td><td class="${tone(r.ytd)}">${pct(r.ytd)}</td><td class="${tone(r.y1)}">${pct(r.y1)}</td><td>${spark(r.spark)}</td></tr>`).join('')||'<tr><td colspan="7">Nothing matches.</td></tr>'}</tbody></table></div>
-   <p class="fine">Prices from Yahoo Finance (last refreshed${esc(new Date(state.index.generated_at).toLocaleString('en-SG'))}). Daily closes; not live quotes.</p></section>`;
+   <p class="fine">Prices from Yahoo Finance (last refreshed ${esc(new Date(state.index.generated_at).toLocaleString('en-SG'))}). Daily closes; not live quotes.</p></section>`;
  }
  // iFAST list + detail
  function ifastMarkup(){
