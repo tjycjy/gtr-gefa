@@ -61,13 +61,13 @@ export async function mountNews(root,{getToken,people=()=>[],openGroup=()=>{}}){
  }
  function headlineCard(){
   const feed=state.headlines;
-  const head=`<div class="home-card-head"><div><span class="eyebrow">HEADLINES · UPDATED DAILY</span><h3>What's moving now</h3></div><div class="fund-refresh-actions"><button class="secondary" id="newsReload" type="button">Reload</button></div></div>`;
-  if(!feed)return `<section class="card news-headlines">${head}<p class="muted">${state.headlinesError?esc('Headlines could not be loaded: '+state.headlinesError):'No headlines yet. They are collected at 7:30 am and 5:30 pm.'}</p></section>`;
+  const head=`<div class="home-card-head"><div><span class="eyebrow">HEADLINES · UPDATED TWICE A DAY</span><h3>What's moving now</h3></div><div class="fund-refresh-actions"><button class="secondary" id="newsReload" type="button">Reload</button></div></div>`;
+  if(!feed)return `<section class="card news-headlines">${head}<p class="muted">${state.headlinesError?esc('Headlines could not be loaded: '+state.headlinesError):'No headlines yet. They are collected every day at about 7:30 am and 5:30 pm (Singapore time).'}</p></section>`;
   const view={region:state.hregion,theme:state.theme,showHidden:state.showHidden},age=briefingAge(feed.generated_at,Date.now(),HEADLINES_STALE_HOURS);
   const items=visibleHeadlines(feed.items,view),shown=state.allHeadlines?items:items.slice(0,HEADLINES_SHOWN),hidden=feed.items.filter(item=>item.relevant===false).length;
   return `<section class="card news-headlines">${head}
-   <p class="fine">Collected ${esc(formatDateTime(feed.generated_at))} from publishers' public news feeds${feed.tagging?'. Themes and fund links are tagged by Claude Haiku; tap a theme to filter':''}. The full analysis below is written once a month.</p>
-   ${age.stale?`<p class="fund-warning" role="status">These headlines are ${Math.round(age.hours)} hours old. They normally refresh at 7:30 am and 5:30 pm.</p>`:''}
+   <p class="fine">Collected ${esc(formatDateTime(feed.generated_at))} from publishers' public news feeds. New headlines come in every day at about <b>7:30 am</b> and <b>5:30 pm</b> (Singapore time).</p>
+   ${age.stale?`<p class="fund-warning" role="status">These headlines are ${Math.round(age.hours)} hours old. They normally refresh at about 7:30 am and 5:30 pm (Singapore time).</p>`:''}
    <div class="news-pills">${[['all','All'],['world','World'],['singapore','Singapore']].map(([key,label])=>`<button type="button" class="${state.hregion===key?'active':''}" data-hregion="${key}">${label} <small>${visibleHeadlines(feed.items,{...view,region:key}).length}</small></button>`).join('')}${state.theme?`<button type="button" class="active" data-theme="">${esc(state.theme)} ✕</button>`:''}${hidden?`<button type="button" class="${state.showHidden?'active':''}" id="newsShowHidden">${state.showHidden?'Hide':'Show'} ${hidden} not market-related</button>`:''}</div>
    <ul class="news-headline-list">${shown.map(item=>`<li><a href="${esc(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer">${esc(item.title)}</a><small><span class="news-chip ${item.region==='singapore'?'sg':''}">${item.region==='singapore'?'SG':'World'}</span> ${esc(item.source)} · ${esc(formatDateTime(item.published))}</small>${item.summary?`<p>${esc(item.summary)}</p>`:''}${reachChips(reachOut(item,people(),sgToday()))}${(item.themes||[]).length?`<div class="news-themes">${item.themes.map(theme=>`<button type="button" data-theme="${esc(theme)}">${esc(theme)}</button>`).join('')}</div>${impactMarkup(item.themes,state.market)}`:''}</li>`).join('')||'<li class="muted">No headlines in this view.</li>'}</ul>
    ${items.length>shown.length?`<button type="button" class="secondary" id="newsMoreHeadlines">Show all ${items.length} headlines</button>`:''}
@@ -82,7 +82,7 @@ export async function mountNews(root,{getToken,people=()=>[],openGroup=()=>{}}){
  }
  function briefingSection(){
   const news=state.news;
-  if(!news)return `<div class="card"><span class="eyebrow">MONTHLY ADVISER BRIEFING</span><h3>No monthly briefing yet</h3><p class="muted">${state.newsError?esc('The briefing could not be loaded: '+state.newsError):'A new one is written on the 1st of each month:the month\'s key stories, why they matter, and a view on every GreatLink fund.'}</p></div>`;
+  if(!news)return '';// this app has no AI-written monthly briefing; the section shows only if one is ever published
   const age=briefingAge(news.generated_at),stories=filterStories(news.stories,state.region);
   return `
    <div class="section-head"><div><span class="eyebrow">MONTHLY ADVISER BRIEFING · NOT FOR CLIENTS</span><h2>${esc(news.headline)}</h2><p>Written ${esc(formatDateTime(news.generated_at))} from sourced reporting. A new one is written on the 1st of each month.</p></div></div>

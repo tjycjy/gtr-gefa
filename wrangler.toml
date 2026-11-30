@@ -3,9 +3,15 @@ name = "gtr-gefa"
 pages_build_output_dir = "./dist"
 compatibility_date = "2026-10-01"
 
-# Shared read-only data: GE forms, product library, commission rates, fund prices and news.
-# This app has no FEED_TOKEN, so it can only read this store, never write to it.
-# If you run your own copy on your own Cloudflare account, remove this block (or point it at your own KV store).
+# G.T.R.'s own data store: GreatLink prices, markets and news headlines, filled twice a day by the GitHub job
+# in .github/workflows/feeds.yml (about 7:30 am and 5:30 pm Singapore time).
+# If you run your own copy on your own Cloudflare account, create your own KV store and put its id here.
 [[kv_namespaces]]
 binding = "FEEDS"
+id = "7ee7d4672f6f45caa9d8204925e475b0"
+
+# GE forms, product library and commission rates: fixed files in the original A.L.F.R.E.D. store, read-only here
+# (this app never writes to it). Remove this block in your own copy; those screens then say nothing is uploaded yet.
+[[kv_namespaces]]
+binding = "LIBRARY"
 id = "365ec6d581fb48f5acaedc1f1d142098"

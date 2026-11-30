@@ -1,0 +1,673 @@
+{
+ "ABBVIE": {
+  "name": "AbbVie Inc.",
+  "symbol": "ABBV"
+ },
+ "AIA Group Ltd": {
+  "manual": true,
+  "name": "AIA Group",
+  "symbol": "1299.HK"
+ },
+ "ASE Technology Holding": {
+  "manual": true,
+  "name": "ASE Technology Holding",
+  "symbol": "ASX"
+ },
+ "ASML": {
+  "name": "ASML Holding N.V.",
+  "symbol": "ASML"
+ },
+ "ASML Holding N.V.": {
+  "name": "ASML Holding N.V.",
+  "symbol": "ASML"
+ },
+ "Advanced Micro Devices Inc.": {
+  "name": "Advanced Micro Devices, Inc.",
+  "symbol": "AMD"
+ },
+ "Alibaba Group Holding Limited": {
+  "manual": true,
+  "name": "Alibaba Group Holding",
+  "symbol": "BABA"
+ },
+ "Alibaba Group Holding Ltd": {
+  "manual": true,
+  "name": "Alibaba Group Holding",
+  "symbol": "BABA"
+ },
+ "Alphabet": {
+  "manual": true,
+  "name": "Alphabet",
+  "symbol": "GOOGL"
+ },
+ "Alphabet Inc.": {
+  "manual": true,
+  "name": "Alphabet",
+  "symbol": "GOOGL"
+ },
+ "Alphabet Inc. (US02079K1079)": {
+  "manual": true,
+  "name": "Alphabet",
+  "symbol": "GOOGL"
+ },
+ "Alphabet Inc. (US02079K3059)": {
+  "manual": true,
+  "name": "Alphabet",
+  "symbol": "GOOGL"
+ },
+ "Alphabet Inc. 194758216": {
+  "manual": true,
+  "name": "Alphabet",
+  "symbol": "GOOGL"
+ },
+ "Alphabet Inc.-A": {
+  "manual": true,
+  "name": "Alphabet",
+  "symbol": "GOOGL"
+ },
+ "Alphabet Inc.-Cl A": {
+  "manual": true,
+  "name": "Alphabet",
+  "symbol": "GOOGL"
+ },
+ "Amazon.Com Inc.": {
+  "name": "Amazon.com, Inc.",
+  "symbol": "AMZN"
+ },
+ "Amazon.com Inc.": {
+  "name": "Amazon.com, Inc.",
+  "symbol": "AMZN"
+ },
+ "American Healthcare REIT Inc.": {
+  "name": "American Healthcare REIT, Inc.",
+  "symbol": "AHR"
+ },
+ "Apple Inc": {
+  "name": "Apple Inc.",
+  "symbol": "AAPL"
+ },
+ "Apple Inc.": {
+  "name": "Apple Inc.",
+  "symbol": "AAPL"
+ },
+ "Ase Technology Holding Company Limited": {
+  "manual": true,
+  "name": "Ase Technology",
+  "symbol": "ASX"
+ },
+ "AstraZeneca": {
+  "name": "AstraZeneca PLC",
+  "symbol": "AZN"
+ },
+ "AstraZeneca PLC": {
+  "name": "AstraZeneca PLC",
+  "symbol": "AZN"
+ },
+ "Astrazeneca PLC": {
+  "name": "AstraZeneca PLC",
+  "symbol": "AZN"
+ },
+ "Axis Bank Limited": {
+  "name": "Axis Bank Limited",
+  "symbol": "AXISBANK.NS"
+ },
+ "BEIGNET INVESTOR LLC": null,
+ "BGF Brown To Green Materials X2US": null,
+ "BHP Billiton Limited": {
+  "name": "BHP Group Limited",
+  "symbol": "BHP"
+ },
+ "BHP Group LTD": {
+  "manual": true,
+  "name": "BHP Group",
+  "symbol": "BHP"
+ },
+ "Bank Central Asia Tbk PT": {
+  "manual": true,
+  "name": "Bank Central Asia Tbk PT",
+  "symbol": "BBCA.JK"
+ },
+ "Bharti Airtel Limited": {
+  "name": "Bharti Airtel Limited",
+  "symbol": "BHARTIARTL.NS"
+ },
+ "Broadcom": {
+  "name": "Broadcom Inc.",
+  "symbol": "AVGO"
+ },
+ "Broadcom Inc.": {
+  "name": "Broadcom Inc.",
+  "symbol": "AVGO"
+ },
+ "CapitaLand Integrated Commercial Trust REIT": {
+  "manual": true,
+  "name": "CapitaLand Integrated Commercial Trust REIT",
+  "symbol": "C38U.SI"
+ },
+ "China Construction Bank": {
+  "name": "China Construction Bank Corporation",
+  "symbol": "0939.HK"
+ },
+ "China Construction Bank Corporation": {
+  "name": "China Construction Bank Corporation",
+  "symbol": "0939.HK"
+ },
+ "Chroma Ate Inc.": {
+  "name": "Chroma ATE Inc.",
+  "symbol": "2360.TW"
+ },
+ "Circuit Fabology Microelectronics Equipment Company Limited": null,
+ "Contemporary Amperex Tec A": {
+  "manual": true,
+  "name": "Contemporary Amperex Tec A",
+  "symbol": "300750.SZ"
+ },
+ "Cummins Inc.": {
+  "name": "Cummins Inc.",
+  "symbol": "CMI"
+ },
+ "DBS Group Holdings Limited": {
+  "manual": true,
+  "name": "DBS Group Holdings",
+  "symbol": "D05.SI"
+ },
+ "DBS Group Holdings Ltd": {
+  "manual": true,
+  "name": "DBS Group Holdings",
+  "symbol": "D05.SI"
+ },
+ "Delta Electronics Thailand Pcl": {
+  "manual": true,
+  "name": "Delta Electronics Thailand",
+  "symbol": "DELTA.BK"
+ },
+ "Deutsche Boerse Ag": {
+  "name": "Deutsche B\u00f6rse AG",
+  "symbol": "DB1.DE"
+ },
+ "Digital Realty Trust Inc.": {
+  "name": "Digital Realty Trust, Inc.",
+  "symbol": "DLR"
+ },
+ "Edwards Lifesciences Corporation": {
+  "name": "Edwards Lifesciences Corporation",
+  "symbol": "EW"
+ },
+ "Eli Lilly & Co.": {
+  "manual": true,
+  "name": "Eli Lilly",
+  "symbol": "LLY"
+ },
+ "Elite Material": {
+  "manual": true,
+  "name": "Elite Material",
+  "symbol": "2383.TW"
+ },
+ "Elite Material Company Limited": {
+  "manual": true,
+  "name": "Elite Material",
+  "symbol": "2383.TW"
+ },
+ "Emerson Electric Co.": {
+  "name": "Emerson Electric Co.",
+  "symbol": "EMR"
+ },
+ "Engie": {
+  "name": "Engie SA",
+  "symbol": "ENGI.PA"
+ },
+ "Equinix Inc.": {
+  "name": "Equinix, Inc.",
+  "symbol": "EQIX"
+ },
+ "Extra Space Storage Inc.": {
+  "name": "Extra Space Storage Inc.",
+  "symbol": "EXR"
+ },
+ "Finecobank Spa": {
+  "manual": true,
+  "name": "Finecobank Spa",
+  "symbol": "FBK.MI"
+ },
+ "Galderma Group AG": {
+  "name": "Galderma Group AG",
+  "symbol": "GALD.SW"
+ },
+ "Gaztransport Et Techniga SA": {
+  "manual": true,
+  "name": "Gaztransport Et Techniga",
+  "symbol": "GTT.PA"
+ },
+ "Gilead Sciences Inc.": {
+  "name": "Gilead Sciences, Inc.",
+  "symbol": "GILD"
+ },
+ "Goodman Group": {
+  "name": "Goodman Group",
+  "symbol": "GMG.AX"
+ },
+ "HDFC Bank Limited": {
+  "name": "HDFC Bank Limited",
+  "symbol": "HDB"
+ },
+ "HDFC Bank Ltd": {
+  "name": "HDFC Bank Limited",
+  "symbol": "HDB"
+ },
+ "Haleon PLC": {
+  "name": "Haleon plc",
+  "symbol": "HLN"
+ },
+ "Hannover Rueck": {
+  "name": "Hannover R\u00fcck SE",
+  "symbol": "HNR1.DE"
+ },
+ "Hiscox Ltd": {
+  "name": "Hiscox Ltd",
+  "symbol": "HSX.L"
+ },
+ "Hitachi Limited": {
+  "manual": true,
+  "name": "Hitachi",
+  "symbol": "6501.T"
+ },
+ "Hoa Phat Group Joint Stock Company": {
+  "name": "Hoa Phat Group Joint Stock Company",
+  "symbol": "HPG19.BK"
+ },
+ "ICICI Bank Limited": {
+  "name": "ICICI Bank Limited",
+  "symbol": "IBN"
+ },
+ "ICICI Bank Ltd": {
+  "name": "ICICI Bank Limited",
+  "symbol": "ICICIBANK.NS"
+ },
+ "Iron Mountain Inc.": {
+  "name": "Iron Mountain Incorporated",
+  "symbol": "IRM"
+ },
+ "JPMorgan Chase & Co.": {
+  "name": "JPMorgan Chase & Co.",
+  "symbol": "JPM"
+ },
+ "Jardine Matheson Holdings Limited": {
+  "name": "Jardine Matheson Holdings Limited",
+  "symbol": "J36.SI"
+ },
+ "Johnson & Johnson": {
+  "name": "Johnson & Johnson",
+  "symbol": "JNJ"
+ },
+ "Joint Stock Commercial Bank for Foreign Trade of Vietnam": {
+  "manual": true,
+  "name": "Joint Stock Commercial Bank for Foreign Trade of Vietnam",
+  "symbol": "VCB.VN"
+ },
+ "KLA Corporation": {
+  "name": "KLA Corporation",
+  "symbol": "KLAC"
+ },
+ "Keppel Corporation Limited": {
+  "manual": true,
+  "name": "Keppel",
+  "symbol": "BN4.SI"
+ },
+ "LionGlobal Short Duration": null,
+ "London Stock Exchange Group": {
+  "name": "London Stock Exchange Group plc",
+  "symbol": "LSEG.L"
+ },
+ "MTEF-EQ Sleeve": null,
+ "Mahindra & Mahindra Limited": {
+  "name": "Mahindra & Mahindra Limited",
+  "symbol": "M&M.NS"
+ },
+ "Masan Group Corporation": {
+  "manual": true,
+  "name": "Masan Group",
+  "symbol": "MSN.VN"
+ },
+ "Mastercard": {
+  "name": "Mastercard Incorporated",
+  "symbol": "MA"
+ },
+ "MediaTek Inc.": {
+  "name": "MediaTek Inc.",
+  "symbol": "2454.TW"
+ },
+ "Mediatek Inc": {
+  "name": "MediaTek Inc.",
+  "symbol": "2454.TW"
+ },
+ "Mediatek Inc.": {
+  "name": "MediaTek Inc.",
+  "symbol": "2454.TW"
+ },
+ "Merck & Co. Inc.": {
+  "name": "Merck & Co., Inc.",
+  "symbol": "MRK"
+ },
+ "Meta Platforms Inc.": {
+  "name": "Meta Platforms, Inc.",
+  "symbol": "META"
+ },
+ "Micron Technology Inc.": {
+  "name": "Micron Technology, Inc.",
+  "symbol": "MU"
+ },
+ "Microsoft": {
+  "name": "Microsoft Corporation",
+  "symbol": "MSFT"
+ },
+ "Microsoft Corporation": {
+  "name": "Microsoft Corporation",
+  "symbol": "MSFT"
+ },
+ "Military Commercial Joint": {
+  "manual": true,
+  "name": "Military Commercial Joint",
+  "symbol": "MBB.VN"
+ },
+ "Mitsubishi UFJ Financial": {
+  "name": "Mitsubishi UFJ Financial Group, Inc.",
+  "symbol": "MUFG"
+ },
+ "Mitsubishi UFJ Financial Group": {
+  "name": "Mitsubishi UFJ Financial Group, Inc.",
+  "symbol": "MUFG"
+ },
+ "Mizuho Financial Group Inc.": {
+  "name": "Mizuho Financial Group, Inc.",
+  "symbol": "MFG"
+ },
+ "Mobile World Investment Corporation": {
+  "manual": true,
+  "name": "Mobile World Investment",
+  "symbol": "MWG.VN"
+ },
+ "Morgan Stanley": {
+  "name": "Morgan Stanley",
+  "symbol": "MS"
+ },
+ "Murata Manufacturing Company Limited": {
+  "manual": true,
+  "name": "Murata Manufacturing",
+  "symbol": "6981.T"
+ },
+ "NNN REIT Inc.": {
+  "name": "NNN REIT, Inc.",
+  "symbol": "NNN"
+ },
+ "NXP Semiconductors NV": {
+  "name": "NXP Semiconductors N.V.",
+  "symbol": "NXPI"
+ },
+ "Naspers N": {
+  "manual": true,
+  "name": "Naspers N",
+  "symbol": "NPN.JO"
+ },
+ "Nextera Energy": {
+  "name": "NextEra Energy, Inc.",
+  "symbol": "NEE"
+ },
+ "Novartis AG (REG)": {
+  "manual": true,
+  "name": "Novartis",
+  "symbol": "NVS"
+ },
+ "Nuvama Wealth Management Limited": {
+  "name": "Nuvama Wealth Management Limited",
+  "symbol": "NUVAMA.NS"
+ },
+ "Nvidia": {
+  "name": "NVIDIA Corporation",
+  "symbol": "NVDA"
+ },
+ "Nvidia Corporation": {
+  "name": "NVIDIA Corporation",
+  "symbol": "NVDA"
+ },
+ "OTP Bank": {
+  "manual": true,
+  "name": "OTP Bank",
+  "symbol": "OTP.BD"
+ },
+ "Oversea-Chinese Banking": {
+  "name": "Oversea-Chinese Banking Corporation Limited",
+  "symbol": "O39.SI"
+ },
+ "Oversea-Chinese Banking Corporation": {
+  "name": "Oversea-Chinese Banking Corporation Limited",
+  "symbol": "O39.SI"
+ },
+ "Paras Defence & Space": {
+  "manual": true,
+  "name": "Paras Defence & Space",
+  "symbol": "PARAS.NS"
+ },
+ "Prologis Inc.": {
+  "name": "Prologis, Inc.",
+  "symbol": "PLD"
+ },
+ "Prudential PLC": {
+  "name": "Prudential plc",
+  "symbol": "PUK"
+ },
+ "Realtek Semiconductor Corporation": {
+  "manual": true,
+  "name": "Realtek Semiconductor",
+  "symbol": "2379.TW"
+ },
+ "Recruit Holdings Company": null,
+ "Refrigeration Electrical Engineering Corporation": {
+  "name": "Refrigeration Electrical Engineering Corporation",
+  "symbol": "REE.VN"
+ },
+ "Reliance Industries Limited": {
+  "name": "Reliance Industries Limited",
+  "symbol": "RELIANCE.NS"
+ },
+ "Roche Holding AG": {
+  "manual": true,
+  "name": "Roche Holding",
+  "symbol": "ROG.SW"
+ },
+ "Rockwell Automation Inc.": {
+  "name": "Rockwell Automation, Inc.",
+  "symbol": "ROK"
+ },
+ "SEA Ltd-ADR": {
+  "manual": true,
+  "name": "SEA -ADR",
+  "symbol": "SE"
+ },
+ "SI Securities Corporation": null,
+ "SK Hynix": {
+  "manual": true,
+  "name": "SK Hynix",
+  "symbol": "000660.KS"
+ },
+ "SK Hynix Inc.": {
+  "manual": true,
+  "name": "SK Hynix",
+  "symbol": "000660.KS"
+ },
+ "SK Square Co. Ltd": {
+  "manual": true,
+  "name": "SK Square",
+  "symbol": "402340.KS"
+ },
+ "SK Square Company Limited": {
+  "manual": true,
+  "name": "SK Square",
+  "symbol": "402340.KS"
+ },
+ "Sacombank": {
+  "manual": true,
+  "name": "Sacombank",
+  "symbol": "STB.VN"
+ },
+ "Safran": {
+  "name": "Safran SA",
+  "symbol": "SAF.PA"
+ },
+ "Samsung C&T": {
+  "name": "Samsung C&T Corporation",
+  "symbol": "028260.KS"
+ },
+ "Samsung Electronics Co. Ltd": {
+  "manual": true,
+  "name": "Samsung Electronics",
+  "symbol": "005930.KS"
+ },
+ "Samsung Electronics Nv Pfd": {
+  "manual": true,
+  "name": "Samsung Electronics Pfd",
+  "symbol": "005935.KS"
+ },
+ "Seagate Hdd Cayman Conv Fix 3.500% 01.06.2028": null,
+ "Shanghai Biren Technology": {
+  "manual": true,
+  "name": "Shanghai Biren Technology",
+  "symbol": "6082.HK"
+ },
+ "Shanghai Biren Technology Company Limited": {
+  "manual": true,
+  "name": "Shanghai Biren Technology",
+  "symbol": "6082.HK"
+ },
+ "Simon Property Group Inc.": {
+  "name": "Simon Property Group, Inc.",
+  "symbol": "SPG"
+ },
+ "Singapore": null,
+ "Singapore Telecommunications Limited": {
+  "manual": true,
+  "name": "Singapore Telecommunications",
+  "symbol": "Z74.SI"
+ },
+ "Sk Square": {
+  "manual": true,
+  "name": "Sk Square",
+  "symbol": "402340.KS"
+ },
+ "SoftBank Group Corporation": {
+  "manual": true,
+  "name": "SoftBank Group",
+  "symbol": "9984.T"
+ },
+ "Sony Group Corporation": {
+  "name": "Sony Group Corporation",
+  "symbol": "SONY"
+ },
+ "Sumitomo Mitsui Financial Group Inc.": {
+  "name": "Sumitomo Mitsui Financial Group, Inc.",
+  "symbol": "SMFG"
+ },
+ "Taiwan Semiconductor": {
+  "manual": true,
+  "name": "Taiwan Semiconductor",
+  "symbol": "TSM"
+ },
+ "Taiwan Semiconductor Manufacturing Co. Ltd": {
+  "manual": true,
+  "name": "Taiwan Semiconductor Manufacturing",
+  "symbol": "TSM"
+ },
+ "Telecommunications Ltd Singapore Telecommunications Lt": {
+  "manual": true,
+  "name": "Telecommunications Singapore Telecommunications Lt",
+  "symbol": "Z74.SI"
+ },
+ "Tencent Holdings Limited": {
+  "manual": true,
+  "name": "Tencent Holdings",
+  "symbol": "0700.HK"
+ },
+ "Tencent Holdings Ltd": {
+  "manual": true,
+  "name": "Tencent Holdings",
+  "symbol": "0700.HK"
+ },
+ "Tesla Inc.": {
+  "name": "Tesla, Inc.",
+  "symbol": "TSLA"
+ },
+ "Tokyo Electron Limited": {
+  "name": "Tokyo Electron Limited",
+  "symbol": "8035.T"
+ },
+ "Toyota Motor Corporation": {
+  "name": "Toyota Motor Corporation",
+  "symbol": "TM"
+ },
+ "UOB-Kay Hian Holdings Limited": {
+  "name": "UOB-Kay Hian Holdings Limited",
+  "symbol": "U10.SI"
+ },
+ "UOL Group Limited": {
+  "name": "UOL Group Limited",
+  "symbol": "U14.SI"
+ },
+ "Ultragreen.Ai Limited": {
+  "name": "UltraGreen.ai Limited",
+  "symbol": "ULG.SI"
+ },
+ "Unimicron Technology Corporation": {
+  "manual": true,
+  "name": "Unimicron Technology",
+  "symbol": "3037.TW"
+ },
+ "United Overseas Bank Limited": {
+  "manual": true,
+  "name": "United Overseas Bank",
+  "symbol": "U11.SI"
+ },
+ "United Overseas Bank Ltd": {
+  "manual": true,
+  "name": "United Overseas Bank",
+  "symbol": "U11.SI"
+ },
+ "UnitedHealth Group Inc.": {
+  "name": "UnitedHealth Group Incorporated",
+  "symbol": "UNH"
+ },
+ "Varun Beverages Limited": {
+  "name": "Varun Beverages Limited",
+  "symbol": "VBL.NS"
+ },
+ "Vertex Pharmaceuticals Inc.": {
+  "name": "Vertex Pharmaceuticals Incorporated",
+  "symbol": "VRTX"
+ },
+ "Vingroup Joint Stock Company": {
+  "name": "Vingroup Joint Stock Company",
+  "symbol": "VIC.VN"
+ },
+ "Vinhomes Joint Stock Company": {
+  "name": "Vinhomes Joint Stock Company",
+  "symbol": "VHM19.BK"
+ },
+ "Visa Inc.": {
+  "name": "Visa Inc.",
+  "symbol": "V"
+ },
+ "Welltower Inc.": {
+  "name": "Welltower Inc.",
+  "symbol": "WELL"
+ },
+ "Welltower Op LLC Conv Fix 3.125% 15.07.2029": null,
+ "Western Digital Corp Conv Fix": null,
+ "Xtrackers MSCI World": null,
+ "Zinka Logistics Solutions Limited": {
+  "manual": true,
+  "name": "Zinka Logistics Solutions",
+  "symbol": "BLACKBUCK.NS"
+ },
+ "iShares AI Innovation Active USDHA": null,
+ "iShares Edge MSCI USA": null,
+ "iShares Global Aerospace & Defence": null,
+ "iShares V Plc - iShares S&P": null
+}

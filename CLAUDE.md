@@ -19,6 +19,11 @@ words, one step at a time, and check each step worked before moving on.
   Every new module must be added to its `ASSETS` list (a test checks this).
 - `tests/`: browser tests (Playwright) that walk through the app with made-up clients.
 - `build.mjs`: makes `dist/` (the app without the test files), which is what goes online.
+- `feeds/` + `.github/workflows/feeds.yml`: a GitHub job that runs every day at about 7:30 am and 5:30 pm
+  Singapore time. It collects news headlines (free RSS), GreatLink prices and history (Great Eastern), market
+  prices (Yahoo Finance) and the economic calendar, and pushes them to `/api/feeds/push` with the secret
+  `GTR_FEED_TOKEN` (GitHub secret) = `FEED_TOKEN` (Cloudflare Pages secret). No AI and no client data.
+  `feeds/state/` holds archives the job commits back between runs. Run it now: Actions tab → Refresh news and funds.
 - `wrangler.toml`: Cloudflare settings.
 
 ## Checking changes

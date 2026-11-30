@@ -1,0 +1,47 @@
+# Refreshes G.T.R.'s News and Funds data twice a day on GitHub's servers (free; nobody's PC needs to be on):
+# news headlines, GreatLink prices and price history, market prices and the economic calendar.
+# GitHub may start a scheduled job up to ~30 minutes late, so the app says "about 7:30 am and 5:30 pm".
+name: Refresh news and funds
+on:
+  schedule:
+    - cron: '15 23 * * *'   # 7:15 am Singapore time
+    - cron: '15 9 * * *'    # 5:15 pm Singapore time
+  workflow_dispatch:         # run now from the Actions tab
+concurrency: feeds
+permissions:
+  contents: write            # to save feeds/state (price history and calendar archives) between runs
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GTR_FEED_URL: https://gtr-gefa.pages.dev
+      GTR_FEED_TOKEN: ${{ secrets.GTR_FEED_TOKEN }}
+    defaults:
+      run:
+        working-directory: feeds
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet yfinance==1.7.0
+      - name: News headlines
+        run: python headlines.py
+        continue-on-error: true
+      - name: GreatLink prices today
+        run: python prices.py
+        continue-on-error: true
+      - name: GreatLink price history
+        run: python history.py
+        continue-on-error: true
+      - name: Markets and economic calendar
+        run: python markets.py push
+        continue-on-error: true
+      - name: Save archives for next time
+        working-directory: .
+        run: |
+          git config user.name 'G.T.R. data job'
+          git config user.email 'actions@users.noreply.github.com'
+          git add feeds/state
+          git diff --cached --quiet || (git commit -q -m 'Data archives updated' && git push -q)

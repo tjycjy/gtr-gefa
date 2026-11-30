@@ -162,34 +162,34 @@ export default {async fetch(request,env){
  // served only to the signed-in owner, never cached by shared caches. Uploaded from the home PC (tools/alfred_forms.py).
  if(request.method==='GET'&&url.pathname==='/api/forms/index'){
   if(!await isOwner(request,env))return json({error:'Sign in to Cloud Sync to open the forms library'},401);
-  const index=await env.FEEDS?.get('forms:index','json').catch(()=>null);
+  const index=await (env.LIBRARY||env.FEEDS)?.get('forms:index','json').catch(()=>null);
   return index?json(index,200,'private, no-store'):json({error:'No forms uploaded yet'},404);
  }
  if(request.method==='GET'&&url.pathname==='/api/forms/file'){
   if(!await isOwner(request,env))return json({error:'Sign in to Cloud Sync to open the forms library'},401);
   const id=url.searchParams.get('id')||'';if(!/^[a-f0-9]{16,64}$/.test(id))return json({error:'Unknown form'},400);
-  const bytes=await env.FEEDS?.get('form:'+id,'arrayBuffer').catch(()=>null);
+  const bytes=await (env.LIBRARY||env.FEEDS)?.get('form:'+id,'arrayBuffer').catch(()=>null);
   if(!bytes)return json({error:'Form file not found'},404);
   return new Response(bytes,{headers:{'content-type':'application/pdf','cache-control':'private, no-store','x-content-type-options':'nosniff','content-disposition':'inline'}});
  }
- // Product library for the whiteboard (owner, 21 Nov 2026): GE brochures, product summaries and internal training packs, uploaded from the
- // home PC (tools/alfred_docs.py). Internal GE documents, so served only to the signed-in owner and never cached, like the forms.
+ // Product library for the whiteboard: GE brochures, product summaries and training packs (read-only LIBRARY store). Never cached.
+ // Forms, product library and commission rates come from env.LIBRARY when bound (see wrangler.toml), otherwise from FEEDS.
  if(request.method==='GET'&&url.pathname==='/api/docs/index'){
   if(!await isOwner(request,env))return json({error:'Sign in to Cloud Sync to open the product library'},401);
-  const index=await env.FEEDS?.get('docs:index','json').catch(()=>null);
+  const index=await (env.LIBRARY||env.FEEDS)?.get('docs:index','json').catch(()=>null);
   return index?json(index,200,'private, no-store'):json({error:'No product library uploaded yet'},404);
  }
  if(request.method==='GET'&&url.pathname==='/api/docs/file'){
   if(!await isOwner(request,env))return json({error:'Sign in to Cloud Sync to open the product library'},401);
   const id=url.searchParams.get('id')||'';if(!/^[a-f0-9]{16,64}$/.test(id))return json({error:'Unknown document'},400);
-  const bytes=await env.FEEDS?.get('doc:'+id,'arrayBuffer').catch(()=>null);
+  const bytes=await (env.LIBRARY||env.FEEDS)?.get('doc:'+id,'arrayBuffer').catch(()=>null);
   if(!bytes)return json({error:'Document not found'},404);
   return new Response(bytes,{headers:{'content-type':'application/pdf','cache-control':'private, no-store','x-content-type-options':'nosniff','content-disposition':'inline'}});
  }
- // GEFA commission rates (owner, 16 Nov 2026): the internal Product Listing, structured on the home PC (tools/alfred_commission.py).
+ // GEFA commission rates: the Product Listing, structured into rates (read-only LIBRARY store).
  if(request.method==='GET'&&url.pathname==='/api/commission/index'){
   if(!await isOwner(request,env))return json({error:'Sign in to Cloud Sync to open commission rates'},401);
-  const index=await env.FEEDS?.get('commission:index','json').catch(()=>null);
+  const index=await (env.LIBRARY||env.FEEDS)?.get('commission:index','json').catch(()=>null);
   return index?json(index,200,'private, no-store'):json({error:'No commission rates uploaded yet'},404);
  }
  if(url.pathname.startsWith('/api/'))return new Response('Not found',{status:404});

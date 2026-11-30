@@ -1,0 +1,1532 @@
+[
+{
+"title": "CB Consumer Confidence",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-10-27T14:00+00:00",
+"forecast": "81.2",
+"previous": "81.9",
+"family": null
+},
+{
+"title": "RBA Gov Bullock Speaks",
+"country": "Australia",
+"currency": "AUD",
+"impact": "Medium",
+"at": "2026-10-28T00:15+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "CPI m/m",
+"country": "Australia",
+"currency": "AUD",
+"impact": "High",
+"at": "2026-10-28T00:30+00:00",
+"forecast": "0.7%",
+"previous": "0.4%",
+"family": null
+},
+{
+"title": "CPI y/y",
+"country": "Australia",
+"currency": "AUD",
+"impact": "High",
+"at": "2026-10-28T00:30+00:00",
+"forecast": "4.2%",
+"previous": "4.0%",
+"family": null
+},
+{
+"title": "Trimmed Mean CPI m/m",
+"country": "Australia",
+"currency": "AUD",
+"impact": "High",
+"at": "2026-10-28T00:30+00:00",
+"forecast": "0.3%",
+"previous": "0.2%",
+"family": null
+},
+{
+"title": "Official Cash Rate",
+"country": "New Zealand",
+"currency": "NZD",
+"impact": "High",
+"at": "2026-10-28T01:00+00:00",
+"forecast": "3.00%",
+"previous": "2.75%",
+"family": null
+},
+{
+"title": "RBNZ Rate Statement",
+"country": "New Zealand",
+"currency": "NZD",
+"impact": "High",
+"at": "2026-10-28T01:00+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "RBNZ Press Conference",
+"country": "New Zealand",
+"currency": "NZD",
+"impact": "High",
+"at": "2026-10-28T02:00+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "Annual Budget Release",
+"country": "UK",
+"currency": "GBP",
+"impact": "High",
+"at": "2026-10-28T12:30+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "Autumn Forecast Statement",
+"country": "UK",
+"currency": "GBP",
+"impact": "Medium",
+"at": "2026-10-28T12:30+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "BOC Monetary Policy Report",
+"country": "Canada",
+"currency": "CAD",
+"impact": "High",
+"at": "2026-10-28T13:45+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "BOC Rate Statement",
+"country": "Canada",
+"currency": "CAD",
+"impact": "High",
+"at": "2026-10-28T13:45+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "Overnight Rate",
+"country": "Canada",
+"currency": "CAD",
+"impact": "High",
+"at": "2026-10-28T13:45+00:00",
+"forecast": "2.50%",
+"previous": "2.25%",
+"family": null
+},
+{
+"title": "BOC Press Conference",
+"country": "Canada",
+"currency": "CAD",
+"impact": "High",
+"at": "2026-10-28T14:30+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "Federal Funds Rate",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-10-28T18:00+00:00",
+"forecast": "4.00%",
+"previous": "4.00%",
+"family": "fomc"
+},
+{
+"title": "FOMC Statement",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-10-28T18:00+00:00",
+"forecast": "",
+"previous": "",
+"family": "fomc"
+},
+{
+"title": "FOMC Press Conference",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-10-28T18:30+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "Advance GDP q/q",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-10-29T12:30+00:00",
+"forecast": "3.2%",
+"previous": "1.5%",
+"family": "us_gdp"
+},
+{
+"title": "Core PCE Price Index m/m",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-10-29T12:30+00:00",
+"forecast": "0.3%",
+"previous": "0.2%",
+"family": null
+},
+{
+"title": "Advance GDP Price Index q/q",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-10-29T12:30+00:00",
+"forecast": "3.2%",
+"previous": "6.2%",
+"family": null
+},
+{
+"title": "Unemployment Claims",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-10-29T12:30+00:00",
+"forecast": "198K",
+"previous": "194K",
+"family": null
+},
+{
+"title": "Main Refinancing Rate",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "High",
+"at": "2026-10-29T13:15+00:00",
+"forecast": "2.65%",
+"previous": "2.65%",
+"family": null
+},
+{
+"title": "Monetary Policy Statement",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "High",
+"at": "2026-10-29T13:15+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "ECB Press Conference",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "High",
+"at": "2026-10-29T13:45+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "Tokyo Core CPI y/y",
+"country": "Japan",
+"currency": "JPY",
+"impact": "Medium",
+"at": "2026-10-29T23:30+00:00",
+"forecast": "2.6%",
+"previous": "2.7%",
+"family": null
+},
+{
+"title": "BOJ Policy Rate",
+"country": "Japan",
+"currency": "JPY",
+"impact": "High",
+"at": "2026-10-30T02:30+00:00",
+"forecast": "<1.25%",
+"previous": "<1.25%",
+"family": null
+},
+{
+"title": "Monetary Policy Statement",
+"country": "Japan",
+"currency": "JPY",
+"impact": "High",
+"at": "2026-10-30T02:30+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "BOJ Outlook Report",
+"country": "Japan",
+"currency": "JPY",
+"impact": "High",
+"at": "2026-10-30T02:31+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "BOJ Outlook Report",
+"country": "Japan",
+"currency": "JPY",
+"impact": "High",
+"at": "2026-10-30T03:02+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "BOJ Policy Rate",
+"country": "Japan",
+"currency": "JPY",
+"impact": "High",
+"at": "2026-10-30T03:02+00:00",
+"forecast": "<1.25%",
+"previous": "<1.25%",
+"family": null
+},
+{
+"title": "Monetary Policy Statement",
+"country": "Japan",
+"currency": "JPY",
+"impact": "High",
+"at": "2026-10-30T03:02+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "BOJ Press Conference",
+"country": "Japan",
+"currency": "JPY",
+"impact": "High",
+"at": "2026-10-30T05:30+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "BOJ Press Conference",
+"country": "Japan",
+"currency": "JPY",
+"impact": "High",
+"at": "2026-10-30T06:30+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "German Prelim CPI m/m",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-10-30T07:29+00:00",
+"forecast": "0.1%",
+"previous": "0.6%",
+"family": null
+},
+{
+"title": "German Prelim GDP q/q",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-10-30T09:00+00:00",
+"forecast": "0.1%",
+"previous": "0.2%",
+"family": null
+},
+{
+"title": "GDP m/m",
+"country": "Canada",
+"currency": "CAD",
+"impact": "Medium",
+"at": "2026-10-30T12:30+00:00",
+"forecast": "0.2%",
+"previous": "0.0%",
+"family": null
+},
+{
+"title": "Employment Cost Index q/q",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-10-30T12:30+00:00",
+"forecast": "0.8%",
+"previous": "0.9%",
+"family": null
+},
+{
+"title": "ISM Manufacturing PMI",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-11-02T15:00+00:00",
+"forecast": "54.7",
+"previous": "54.5",
+"family": null
+},
+{
+"title": "Cash Rate",
+"country": "Australia",
+"currency": "AUD",
+"impact": "High",
+"at": "2026-11-03T03:30+00:00",
+"forecast": "4.85%",
+"previous": "4.60%",
+"family": null
+},
+{
+"title": "RBA Monetary Policy Statement",
+"country": "Australia",
+"currency": "AUD",
+"impact": "High",
+"at": "2026-11-03T03:30+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "RBA Rate Statement",
+"country": "Australia",
+"currency": "AUD",
+"impact": "High",
+"at": "2026-11-03T03:30+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "RBA Press Conference",
+"country": "Australia",
+"currency": "AUD",
+"impact": "High",
+"at": "2026-11-03T04:30+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "CPI m/m",
+"country": "Switzerland",
+"currency": "CHF",
+"impact": "Medium",
+"at": "2026-11-03T07:30+00:00",
+"forecast": "0.0%",
+"previous": "0.0%",
+"family": null
+},
+{
+"title": "JOLTS Job Openings",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-11-03T15:00+00:00",
+"forecast": "7.11M",
+"previous": "7.08M",
+"family": null
+},
+{
+"title": "Congressional Elections",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-11-03T15:16+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "BOC Gov Macklem Speaks",
+"country": "Canada",
+"currency": "CAD",
+"impact": "Medium",
+"at": "2026-11-03T16:00+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "Employment Change q/q",
+"country": "New Zealand",
+"currency": "NZD",
+"impact": "High",
+"at": "2026-11-03T21:45+00:00",
+"forecast": "0.4%",
+"previous": "0.5%",
+"family": null
+},
+{
+"title": "Unemployment Rate",
+"country": "New Zealand",
+"currency": "NZD",
+"impact": "High",
+"at": "2026-11-03T21:45+00:00",
+"forecast": "5.5%",
+"previous": "5.6%",
+"family": null
+},
+{
+"title": "Core CPI Flash Estimate y/y",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-11-04T10:00+00:00",
+"forecast": "2.5%",
+"previous": "2.5%",
+"family": null
+},
+{
+"title": "CPI Flash Estimate y/y",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-11-04T10:00+00:00",
+"forecast": "4.0%",
+"previous": "3.8%",
+"family": null
+},
+{
+"title": "ISM Services PMI",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-11-04T15:00+00:00",
+"forecast": "54.9",
+"previous": "54.9",
+"family": null
+},
+{
+"title": "BOE Monetary Policy Report",
+"country": "UK",
+"currency": "GBP",
+"impact": "High",
+"at": "2026-11-05T12:00+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "Monetary Policy Summary",
+"country": "UK",
+"currency": "GBP",
+"impact": "High",
+"at": "2026-11-05T12:00+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "MPC Official Bank Rate Votes",
+"country": "UK",
+"currency": "GBP",
+"impact": "High",
+"at": "2026-11-05T12:00+00:00",
+"forecast": "7-0-2",
+"previous": "3-0-6",
+"family": null
+},
+{
+"title": "Official Bank Rate",
+"country": "UK",
+"currency": "GBP",
+"impact": "High",
+"at": "2026-11-05T12:00+00:00",
+"forecast": "4.00%",
+"previous": "3.75%",
+"family": null
+},
+{
+"title": "BOE Gov Bailey Speaks",
+"country": "UK",
+"currency": "GBP",
+"impact": "High",
+"at": "2026-11-05T12:30+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "SNB Chairman Schlegel Speaks",
+"country": "Switzerland",
+"currency": "CHF",
+"impact": "Medium",
+"at": "2026-11-05T12:40+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "Unemployment Claims",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-11-05T13:30+00:00",
+"forecast": "197K",
+"previous": "194K",
+"family": null
+},
+{
+"title": "BOC Gov Macklem Speaks",
+"country": "Canada",
+"currency": "CAD",
+"impact": "Medium",
+"at": "2026-11-05T15:30+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "ECB President Lagarde Speaks",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-11-05T18:00+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "Annual Budget Release",
+"country": "Canada",
+"currency": "CAD",
+"impact": "Medium",
+"at": "2026-11-05T21:00+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "Employment Change",
+"country": "Canada",
+"currency": "CAD",
+"impact": "High",
+"at": "2026-11-06T13:30+00:00",
+"forecast": "14.5K",
+"previous": "-68.3K",
+"family": null
+},
+{
+"title": "Unemployment Rate",
+"country": "Canada",
+"currency": "CAD",
+"impact": "High",
+"at": "2026-11-06T13:30+00:00",
+"forecast": "6.5%",
+"previous": "6.5%",
+"family": null
+},
+{
+"title": "Average Hourly Earnings m/m",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-11-06T13:30+00:00",
+"forecast": "0.3%",
+"previous": "0.1%",
+"family": null
+},
+{
+"title": "Non-Farm Employment Change",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-11-06T13:30+00:00",
+"forecast": "63K",
+"previous": "29K",
+"family": "us_jobs"
+},
+{
+"title": "Unemployment Rate",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-11-06T13:30+00:00",
+"forecast": "4.2%",
+"previous": "4.2%",
+"family": null
+},
+{
+"title": "Ivey PMI",
+"country": "Canada",
+"currency": "CAD",
+"impact": "Medium",
+"at": "2026-11-06T15:00+00:00",
+"forecast": "57.7",
+"previous": "58.2",
+"family": null
+},
+{
+"title": "Prelim UoM Consumer Sentiment",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-11-06T15:00+00:00",
+"forecast": "47.8",
+"previous": "46.3",
+"family": null
+},
+{
+"title": "Prelim UoM Inflation Expectations",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-11-06T15:00+00:00",
+"forecast": "",
+"previous": "4.7%",
+"family": null
+},
+{
+"title": "BOJ Gov Ueda Speaks",
+"country": "Japan",
+"currency": "JPY",
+"impact": "High",
+"at": "2026-11-06T16:00+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "Parliamentary Elections",
+"country": "New Zealand",
+"currency": "NZD",
+"impact": "High",
+"at": "2026-11-06T21:45+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "BOE Gov Bailey Speaks",
+"country": "UK",
+"currency": "GBP",
+"impact": "Medium",
+"at": "2026-11-09T17:25+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "FOMC Member Waller Speaks",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-11-10T09:00+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "Core CPI m/m",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-11-10T13:30+00:00",
+"forecast": "0.2%",
+"previous": "0.3%",
+"family": "us_cpi"
+},
+{
+"title": "CPI m/m",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-11-10T13:30+00:00",
+"forecast": "0.3%",
+"previous": "0.6%",
+"family": "us_cpi"
+},
+{
+"title": "ECB President Lagarde Speaks",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-11-11T09:45+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "GDP m/m",
+"country": "UK",
+"currency": "GBP",
+"impact": "High",
+"at": "2026-11-12T07:00+00:00",
+"forecast": "0.0%",
+"previous": "0.1%",
+"family": null
+},
+{
+"title": "Prelim GDP q/q",
+"country": "UK",
+"currency": "GBP",
+"impact": "Medium",
+"at": "2026-11-12T07:00+00:00",
+"forecast": "0.7%",
+"previous": "0.5%",
+"family": null
+},
+{
+"title": "Unemployment Claims",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-11-12T13:30+00:00",
+"forecast": "194K",
+"previous": "189K",
+"family": null
+},
+{
+"title": "ECB President Lagarde Speaks",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-11-12T19:30+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "Core PPI m/m",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-11-13T13:30+00:00",
+"forecast": "0.3%",
+"previous": "0.7%",
+"family": null
+},
+{
+"title": "PPI m/m",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-11-13T13:30+00:00",
+"forecast": "0.4%",
+"previous": "1.3%",
+"family": null
+},
+{
+"title": "CPI m/m",
+"country": "Canada",
+"currency": "CAD",
+"impact": "High",
+"at": "2026-11-16T13:30+00:00",
+"forecast": "0.3%",
+"previous": "0.1%",
+"family": null
+},
+{
+"title": "Median CPI y/y",
+"country": "Canada",
+"currency": "CAD",
+"impact": "High",
+"at": "2026-11-16T13:30+00:00",
+"forecast": "2.0%",
+"previous": "1.9%",
+"family": null
+},
+{
+"title": "Trimmed CPI y/y",
+"country": "Canada",
+"currency": "CAD",
+"impact": "High",
+"at": "2026-11-16T13:30+00:00",
+"forecast": "1.9%",
+"previous": "1.8%",
+"family": null
+},
+{
+"title": "Common CPI y/y",
+"country": "Canada",
+"currency": "CAD",
+"impact": "Medium",
+"at": "2026-11-16T13:30+00:00",
+"forecast": "2.5%",
+"previous": "2.4%",
+"family": null
+},
+{
+"title": "Fed Chairman Warsh Speaks",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-11-16T17:00+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "RBA Gov Bullock Speaks",
+"country": "Australia",
+"currency": "AUD",
+"impact": "High",
+"at": "2026-11-16T22:50+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "RBNZ Gov Breman Speaks",
+"country": "New Zealand",
+"currency": "NZD",
+"impact": "Medium",
+"at": "2026-11-17T00:00+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "Inflation Expectations q/q",
+"country": "New Zealand",
+"currency": "NZD",
+"impact": "High",
+"at": "2026-11-17T02:00+00:00",
+"forecast": "",
+"previous": "2.34%",
+"family": null
+},
+{
+"title": "Average Earnings Index 3m/y",
+"country": "UK",
+"currency": "GBP",
+"impact": "Medium",
+"at": "2026-11-17T07:00+00:00",
+"forecast": "3.5%",
+"previous": "3.7%",
+"family": null
+},
+{
+"title": "Core Retail Sales m/m",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-11-17T13:30+00:00",
+"forecast": "0.4%",
+"previous": "0.9%",
+"family": null
+},
+{
+"title": "Retail Sales m/m",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-11-17T13:30+00:00",
+"forecast": "0.2%",
+"previous": "0.8%",
+"family": "us_retail"
+},
+{
+"title": "Wage Price Index q/q",
+"country": "Australia",
+"currency": "AUD",
+"impact": "Medium",
+"at": "2026-11-18T00:30+00:00",
+"forecast": "0.9%",
+"previous": "0.8%",
+"family": null
+},
+{
+"title": "CPI y/y",
+"country": "UK",
+"currency": "GBP",
+"impact": "High",
+"at": "2026-11-18T07:00+00:00",
+"forecast": "3.6%",
+"previous": "3.5%",
+"family": null
+},
+{
+"title": "BOE Gov Bailey Speaks",
+"country": "UK",
+"currency": "GBP",
+"impact": "High",
+"at": "2026-11-18T07:30+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "ECB Financial Stability Review",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-11-18T09:00+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "ECB President Lagarde Speaks",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-11-18T14:25+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "BOE Gov Bailey Speaks",
+"country": "UK",
+"currency": "GBP",
+"impact": "High",
+"at": "2026-11-18T15:00+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "RBNZ Gov Breman Speaks",
+"country": "New Zealand",
+"currency": "NZD",
+"impact": "Medium",
+"at": "2026-11-18T18:00+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "FOMC Meeting Minutes",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-11-18T19:00+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "Employment Change",
+"country": "Australia",
+"currency": "AUD",
+"impact": "High",
+"at": "2026-11-19T00:30+00:00",
+"forecast": "25.2K",
+"previous": "-39.3K",
+"family": null
+},
+{
+"title": "Unemployment Rate",
+"country": "Australia",
+"currency": "AUD",
+"impact": "High",
+"at": "2026-11-19T00:30+00:00",
+"forecast": "4.7%",
+"previous": "4.7%",
+"family": null
+},
+{
+"title": "ECB President Lagarde Speaks",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-11-19T13:30+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "Philly Fed Manufacturing Index",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-11-19T13:30+00:00",
+"forecast": "19.2",
+"previous": "20.9",
+"family": null
+},
+{
+"title": "Unemployment Claims",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-11-19T13:30+00:00",
+"forecast": "199K",
+"previous": "200K",
+"family": null
+},
+{
+"title": "Retail Sales m/m",
+"country": "UK",
+"currency": "GBP",
+"impact": "Medium",
+"at": "2026-11-20T07:00+00:00",
+"forecast": "0.0%",
+"previous": "-0.4%",
+"family": null
+},
+{
+"title": "ECB President Lagarde Speaks",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-11-20T08:15+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "FOMC Member Waller Speaks",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-11-20T13:25+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "Revised UoM Consumer Sentiment",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-11-20T15:00+00:00",
+"forecast": "52.1",
+"previous": "51.0",
+"family": null
+},
+{
+"title": "Revised UoM Inflation Expectations",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-11-20T15:00+00:00",
+"forecast": "",
+"previous": "4.3%",
+"family": null
+},
+{
+"title": "President Trump Speaks",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-11-20T17:00+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "French Flash Manufacturing PMI",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-11-23T08:15+00:00",
+"forecast": "49.8",
+"previous": "49.3",
+"family": null
+},
+{
+"title": "French Flash Services PMI",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-11-23T08:15+00:00",
+"forecast": "47.4",
+"previous": "48.4",
+"family": null
+},
+{
+"title": "German Flash Manufacturing PMI",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-11-23T08:30+00:00",
+"forecast": "54.1",
+"previous": "54.2",
+"family": null
+},
+{
+"title": "German Flash Services PMI",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-11-23T08:30+00:00",
+"forecast": "52.4",
+"previous": "51.7",
+"family": null
+},
+{
+"title": "Flash Manufacturing PMI",
+"country": "UK",
+"currency": "GBP",
+"impact": "Medium",
+"at": "2026-11-23T09:30+00:00",
+"forecast": "53.0",
+"previous": "52.8",
+"family": null
+},
+{
+"title": "Flash Services PMI",
+"country": "UK",
+"currency": "GBP",
+"impact": "Medium",
+"at": "2026-11-23T09:30+00:00",
+"forecast": "53.0",
+"previous": "53.1",
+"family": null
+},
+{
+"title": "Flash Manufacturing PMI",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-11-23T14:45+00:00",
+"forecast": "54.5",
+"previous": "56.0",
+"family": null
+},
+{
+"title": "Flash Services PMI",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-11-23T14:45+00:00",
+"forecast": "55.6",
+"previous": "57.9",
+"family": null
+},
+{
+"title": "CB Consumer Confidence",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-11-24T15:00+00:00",
+"forecast": "92.1",
+"previous": "91.7",
+"family": null
+},
+{
+"title": "BOC Gov Macklem Speaks",
+"country": "Canada",
+"currency": "CAD",
+"impact": "Medium",
+"at": "2026-11-24T17:25+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "CPI m/m",
+"country": "Australia",
+"currency": "AUD",
+"impact": "High",
+"at": "2026-11-25T00:30+00:00",
+"forecast": "0.4%",
+"previous": "0.8%",
+"family": null
+},
+{
+"title": "CPI y/y",
+"country": "Australia",
+"currency": "AUD",
+"impact": "High",
+"at": "2026-11-25T00:30+00:00",
+"forecast": "4.8%",
+"previous": "4.3%",
+"family": null
+},
+{
+"title": "Trimmed Mean CPI m/m",
+"country": "Australia",
+"currency": "AUD",
+"impact": "High",
+"at": "2026-11-25T00:30+00:00",
+"forecast": "0.3%",
+"previous": "0.3%",
+"family": null
+},
+{
+"title": "Core PCE Price Index m/m",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-11-25T13:30+00:00",
+"forecast": "0.3%",
+"previous": "0.3%",
+"family": null
+},
+{
+"title": "Prelim GDP q/q",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-11-25T13:30+00:00",
+"forecast": "3.5%",
+"previous": "3.4%",
+"family": null
+},
+{
+"title": "Prelim GDP Price Index q/q",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-11-25T13:30+00:00",
+"forecast": "2.3%",
+"previous": "2.3%",
+"family": null
+},
+{
+"title": "Unemployment Claims",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-11-25T13:30+00:00",
+"forecast": "201K",
+"previous": "203K",
+"family": null
+},
+{
+"title": "Monetary Policy Report Hearings",
+"country": "UK",
+"currency": "GBP",
+"impact": "Medium",
+"at": "2026-11-25T14:15+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "Tokyo Core CPI y/y",
+"country": "Japan",
+"currency": "JPY",
+"impact": "Medium",
+"at": "2026-11-26T23:30+00:00",
+"forecast": "2.9%",
+"previous": "2.6%",
+"family": null
+},
+{
+"title": "BOJ Gov Ueda Speaks",
+"country": "Japan",
+"currency": "JPY",
+"impact": "High",
+"at": "2026-11-30T01:05+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "German Prelim CPI m/m",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-11-30T07:29+00:00",
+"forecast": "-0.3%",
+"previous": "-0.2%",
+"family": null
+},
+{
+"title": "GDP m/m",
+"country": "Canada",
+"currency": "CAD",
+"impact": "High",
+"at": "2026-11-30T13:30+00:00",
+"forecast": "-0.1%",
+"previous": "0.0%",
+"family": null
+},
+{
+"title": "ECB President Lagarde Speaks",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-11-30T14:30+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "ECB President Lagarde Speaks",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-11-30T16:30+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "RBA Gov Bullock Speaks",
+"country": "Australia",
+"currency": "AUD",
+"impact": "High",
+"at": "2026-12-01T08:15+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "Core CPI Flash Estimate y/y",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-12-01T10:00+00:00",
+"forecast": "2.6%",
+"previous": "2.5%",
+"family": null
+},
+{
+"title": "CPI Flash Estimate y/y",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-12-01T10:00+00:00",
+"forecast": "3.8%",
+"previous": "4.0%",
+"family": null
+},
+{
+"title": "ISM Manufacturing PMI",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-12-01T15:00+00:00",
+"forecast": "55.2",
+"previous": "55.5",
+"family": null
+},
+{
+"title": "JOLTS Job Openings",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-12-01T15:00+00:00",
+"forecast": "7.49M",
+"previous": "7.52M",
+"family": null
+},
+{
+"title": "GDP q/q",
+"country": "Australia",
+"currency": "AUD",
+"impact": "High",
+"at": "2026-12-02T00:30+00:00",
+"forecast": "0.5%",
+"previous": "0.4%",
+"family": null
+},
+{
+"title": "CPI m/m",
+"country": "Switzerland",
+"currency": "CHF",
+"impact": "High",
+"at": "2026-12-02T07:30+00:00",
+"forecast": "-0.3%",
+"previous": "0.2%",
+"family": null
+},
+{
+"title": "ECB President Lagarde Speaks",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-12-02T08:40+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "ECB President Lagarde Speaks",
+"country": "Euro area",
+"currency": "EUR",
+"impact": "Medium",
+"at": "2026-12-03T09:00+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "ISM Services PMI",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-12-03T15:00+00:00",
+"forecast": "54.6",
+"previous": "54.5",
+"family": null
+},
+{
+"title": "Employment Change",
+"country": "Canada",
+"currency": "CAD",
+"impact": "High",
+"at": "2026-12-04T13:30+00:00",
+"forecast": "20.3K",
+"previous": "-4.7K",
+"family": null
+},
+{
+"title": "Unemployment Rate",
+"country": "Canada",
+"currency": "CAD",
+"impact": "High",
+"at": "2026-12-04T13:30+00:00",
+"forecast": "6.7%",
+"previous": "6.7%",
+"family": null
+},
+{
+"title": "Average Hourly Earnings m/m",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-12-04T13:30+00:00",
+"forecast": "0.3%",
+"previous": "0.4%",
+"family": null
+},
+{
+"title": "Non-Farm Employment Change",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-12-04T13:30+00:00",
+"forecast": "92K",
+"previous": "165K",
+"family": "us_jobs"
+},
+{
+"title": "Unemployment Rate",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-12-04T13:30+00:00",
+"forecast": "4.1%",
+"previous": "4.1%",
+"family": null
+},
+{
+"title": "Prelim UoM Consumer Sentiment",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-12-04T15:00+00:00",
+"forecast": "53.1",
+"previous": "51.0",
+"family": null
+},
+{
+"title": "Prelim UoM Inflation Expectations",
+"country": "US",
+"currency": "USD",
+"impact": "Medium",
+"at": "2026-12-04T15:00+00:00",
+"forecast": "",
+"previous": "4.3%",
+"family": null
+}
+]
