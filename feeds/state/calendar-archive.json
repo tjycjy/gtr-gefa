@@ -2104,6 +2104,26 @@
 "country": "Japan",
 "currency": "JPY",
 "impact": "High",
+"at": "2026-12-18T02:53+00:00",
+"forecast": "<1.50%",
+"previous": "<1.25%",
+"family": null
+},
+{
+"title": "Monetary Policy Statement",
+"country": "Japan",
+"currency": "JPY",
+"impact": "High",
+"at": "2026-12-18T02:53+00:00",
+"forecast": "",
+"previous": "",
+"family": null
+},
+{
+"title": "BOJ Policy Rate",
+"country": "Japan",
+"currency": "JPY",
+"impact": "High",
 "at": "2026-12-18T03:30+00:00",
 "forecast": "<1.50%",
 "previous": "<1.25%",
