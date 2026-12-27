@@ -2268,5 +2268,15 @@
 "forecast": "3.2%",
 "previous": "2.9%",
 "family": null
+},
+{
+"title": "FOMC Meeting Minutes",
+"country": "US",
+"currency": "USD",
+"impact": "High",
+"at": "2026-12-30T19:00+00:00",
+"forecast": "",
+"previous": "",
+"family": null
 }
 ]
